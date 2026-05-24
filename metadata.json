@@ -1,0 +1,6 @@
+{
+  "name": "Miss TyraX",
+  "description": "Chat with Miss TyraX, the sassy, confident, totally real queen who takes no nonsense and has a sweet spot for Pelumi x.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
